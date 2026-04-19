@@ -1,20 +1,43 @@
-# Duplicate Files Remover
-This script removes duplicate files in the directory where the script runs.
+# 🧹 Duplicate Files Remover
 
-### Prerequisites
-* No external libraries are used
-* os
-* hashlib
+A simple Python script that detects and removes duplicate files from a directory by comparing file content using hashing.
 
-### How to run the script
-Execute `python3 duplicatefileremover.py` 
+---
 
-### Screenshot/GIF showing the sample use of the script
-<!--Remove the below lines and add yours -->
-![Screenshot of the Output](Screenshot.png)
+## 📌 Features
+- Detects duplicate files based on content (not file name)
+- Uses efficient hashing (MD5)
+- Automatically removes duplicate files
+- Lightweight and fast (no external libraries required)
 
-## Working
-The script first lists all the files in the directory. It takes MD5 hash of each file, when hash of 2 files become same it deletes the file.
+---
 
-## Author Name
-Jaisree 
+## ⚙️ Prerequisites
+- Python installed
+- Uses built-in modules:
+  - `os`
+  - `hashlib`
+
+---
+
+## ▶️ How to Run
+
+```bash
+python3 duplicatefileremover.py
+
+## Sample Output
+
+(Add your screenshot below)
+
+##How It Works
+The script scans all files in the directory.
+It generates an MD5 hash for each file.
+Files with the same hash are identified as duplicates.
+Duplicate files are removed, keeping only one copy.
+##Important Note
+Duplicate files are permanently deleted.
+It is recommended to test the script on sample files before using it on important data.
+
+##Author
+
+Jaisree
