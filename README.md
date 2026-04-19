@@ -1,43 +1,43 @@
-# 🧹 Duplicate Files Remover
+## Duplicate Files Remover  
 
-A simple Python script that detects and removes duplicate files from a directory by comparing file content using hashing.
+This is a simple Python script that helps you find and remove duplicate files from a folder. It works by comparing the actual content of files instead of just their names.  
 
----
+## Features  
+Detects duplicate files based on file content  
+Uses MD5 hashing for accurate comparison  
+Automatically removes duplicate files  
+Fast and lightweight (no external libraries needed)  
 
-## 📌 Features
-- Detects duplicate files based on content (not file name)
-- Uses efficient hashing (MD5)
-- Automatically removes duplicate files
-- Lightweight and fast (no external libraries required)
+## Prerequisites  
+Python should be installed on your system  
+Uses built-in modules:  
+os  
+hashlib  
 
----
+## How to Run  
 
-## ⚙️ Prerequisites
-- Python installed
-- Uses built-in modules:
-  - `os`
-  - `hashlib`
+Run the script using the following command:  
 
----
+python3 duplicatefileremover.py  
 
-## ▶️ How to Run
+Make sure you run it inside the folder you want to check.  
 
-```bash
-python3 duplicatefileremover.py
+## Sample Output  
 
-## Sample Output
+Add your screenshot here to show how the output looks.  
 
-(Add your screenshot below)
+## How It Works  
 
-##How It Works
-The script scans all files in the directory.
-It generates an MD5 hash for each file.
-Files with the same hash are identified as duplicates.
-Duplicate files are removed, keeping only one copy.
-##Important Note
-Duplicate files are permanently deleted.
-It is recommended to test the script on sample files before using it on important data.
+The script scans all the files in the folder.  
+It generates an MD5 hash value for each file.  
+If two files have the same hash value, they are considered duplicates.  
+The script keeps one file and deletes the duplicate copies.  
 
-##Author
+## Important Note  
 
-Jaisree
+Duplicate files are permanently deleted from your system.  
+It is recommended to test the script on sample files before using it on important data.  
+
+ 
+## Jaisree  
+Author 
